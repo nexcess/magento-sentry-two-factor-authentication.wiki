@@ -2,8 +2,8 @@
 
 Sentry Two-Factor Authentication will work with the following versions of Magento:
 
-* Magento Community 1.6, 1.7, 1.8, 1.9
-* Magento Enterprise 1.14, 1.13, 1.12, 1.11
+* Magento Community 1.6 - 1.9
+* Magento Enterprise 1.11 - 1.14
 
 
 ### Installation
