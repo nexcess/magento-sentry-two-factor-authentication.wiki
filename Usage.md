@@ -8,7 +8,7 @@ After successfully entering your user name and password, Google Authenticator re
 
 ### Logging in with Duo Mobile
 
-After successfully entering your user name and password, Duo Mobile will ask you to choose a device with which to authenticate. You may also select one of three options for authentication: push notification, phone call, or passcode. You must use Duo Mobile on your mobile device to complete authentication. For more information about the authentication methods available for Duo Mobile, visit the [Duo Security website](https://duo.com/docs).
+After successfully entering your user name and password, Duo Mobile will ask you to choose a device with which to authenticate. You may also select one of three options for authentication: push notification, phone call, or passcode. You must use Duo Mobile on your mobile device to complete authentication when using push notifications. For more information about the authentication methods available for Duo Mobile, visit the [Duo Security website](https://duo.com/docs).
  
 
 ### Resetting Authenticators
